@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="styles.css" />
+		<title>Simple Calculator</title>
+	</head>
+	<body>
+		<div class="calculator" role="main" aria-label="Simple Calculator">
+			<h1>Simple Calculator</h1>
+			<div
+				class="operations__block"
+				role="group"
+				aria-label="Mathematical operations"
+			>
+				<button
+					class="operation__button"
+					id="add"
+					aria-label="Add numbers"
+					title="Add (Ctrl+Plus)"
+				>
+					+
+				</button>
+				<button
+					class="operation__button"
+					id="subtract"
+					aria-label="Subtract numbers"
+					title="Subtract (Ctrl+Minus)"
+				>
+					-
+				</button>
+				<button
+					class="operation__button"
+					id="multiply"
+					aria-label="Multiply numbers"
+					title="Multiply (Ctrl+*)"
+				>
+					×
+				</button>
+				<button
+					class="operation__button"
+					id="divide"
+					aria-label="Divide numbers"
+					title="Divide (Ctrl+/)"
+				>
+					÷
+				</button>
+			</div>
+			<div class="input__block">
+				<div class="input__block-item">
+					<label for="first-number">First number</label>
+					<input
+						type="number"
+						id="first-number"
+						value="1"
+						aria-describedby="input-help"
+					/>
+				</div>
+				<div class="input__block-item">
+					<label for="second-number">Second number</label>
+					<input
+						type="number"
+						id="second-number"
+						value="1"
+						aria-describedby="input-help"
+					/>
+				</div>
+			</div>
+			<div class="result__block" role="status" aria-live="polite">
+				<span class="result__text" id="result">Result:</span>
+			</div>
+		</div>
+
+		<script src="main.js"></script>
+	</body>
+</html>
